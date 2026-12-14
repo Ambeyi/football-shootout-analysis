@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+<title>Mean absolute change by prior strength, percentage points</title>
+<rect width="720" height="380" fill="#f7fafc"/>
+<g font-family="sans-serif" font-size="15" fill="#143247">
+<text x="28" y="35" font-size="21">Mean absolute change in percentage points</text>
+<text x="28" y="66" fill="#00675e">1–5 appearances</text>
+<text x="210" y="66" fill="#884117">6+ appearances</text>
+<text x="28" y="119">Strength 0</text>
+<rect x="145" y="90" width="0.0" height="18" fill="#00675e"/>
+<text x="153.0" y="105">0.00</text>
+<rect x="145" y="114" width="0.0" height="18" fill="#a55320"/>
+<text x="153.0" y="129">0.00</text>
+<text x="28" y="189">Strength 2</text>
+<rect x="145" y="160" width="174.9832327297116" height="18" fill="#00675e"/>
+<text x="327.98323272971163" y="175">17.50</text>
+<rect x="145" y="184" width="23.804675502279487" height="18" fill="#a55320"/>
+<text x="176.80467550227948" y="199">2.38</text>
+<text x="28" y="259">Strength 10</text>
+<rect x="145" y="230" width="272.4296829930633" height="18" fill="#00675e"/>
+<text x="425.4296829930633" y="245">27.24</text>
+<rect x="145" y="254" width="68.0211657762635" height="18" fill="#a55320"/>
+<text x="221.0211657762635" y="269">6.80</text>
+<text x="28" y="329">Strength 20</text>
+<rect x="145" y="300" width="295.02786813105246" height="18" fill="#00675e"/>
+<text x="448.02786813105246" y="315">29.50</text>
+<rect x="145" y="324" width="89.46323215652109" height="18" fill="#a55320"/>
+<text x="242.4632321565211" y="339">8.95</text>
+</g></svg>
